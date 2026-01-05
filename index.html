@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Education Platform</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+       
+        .hero {
+            background: linear-gradient(rgba(13,110,253,0.85), rgba(10,88,202,0.85));
+            height: 585px;
+            color: white;
+            padding: 80px 0;
+            margin-bootom: 70px;
+            text-align: center;
+        }
+        .home-box {
+            background: linear-gradient(rgba(13,110,253,0.85), rgba(10,88,202,0.85));
+            padding: 70px 60px;
+            margin-top: 50px;  
+            margin-bootom: 50px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        .about
+        {
+            padding: 80px 0px;
+        }
+        .section-title {
+            font-weight: 600;
+            margin-bottom: 40px;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        footer {
+            background-color: #212529;
+            color: #adb5bd;
+        }
+
+        .instructor-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-semibold" href="#">EduLearn</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#eduNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="eduNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#courses">Courses</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#instructors">Instructors</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#contact">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-primary btn-sm js-scroll-trigger" href="#contact">Enroll Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script>
+    $('.js-scroll-trigger').click(function () {
+        $('.navbar-collapse').collapse('hide');
+    });
+</script>
+
+<!-- ================= HERO ================= -->
+<section class="hero text-center">
+    <div class="container home-box">
+        <h1 class="display-5 fw-bold">Learn Skills That Matter</h1>
+        <p class="lead mt-3 ">Professional online courses for students and beginners</p>
+        <a href="#courses" class="btn btn-light btn-lg mt-3">Explore Courses</a>
+    </div>
+</section>
+
+<!-- ================= ABOUT US ================= -->
+<section class="py-5 about mt-5" id="about">
+    <div class="container">
+        <h2 class="text-center section-title">About EduLearn</h2>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p>
+                    <strong>EduLearn</strong> is a modern online learning platform designed to help students learn anytime, anywhere with structured, high‑quality courses. Our mission is to make practical, career‑oriented education accessible to every learner, whether you are in school, college, or upskilling for your career.<br>
+                    With step‑by‑step courses, doubt support, and continuous updates, our goal is to build your confidence, improve your skills..<br>
+                    We collaborate with experienced instructors to create interactive lessons, quizzes, and projects so you can truly understand concepts, not just memorize them. At EduLearn, every course is built to be simple to follow, mobile‑friendly, and focused on real‑world skills you can start using from day one...
+                </p>
+                <p>
+                    We focus on hands-on training, expert mentorship, and flexible learning so that
+                    learners can grow at their own pace and build a strong career foundation.
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <div class="row text-center">
+                    <div class="col-4">
+                        <h3 class="text-primary">100+</h3>
+                        <p>Courses</p>
+                    </div>
+                    <div class="col-4">
+                        <h3 class="text-primary">5K+</h3>
+                        <p>Students</p>
+                    </div>
+                    <div class="col-4">
+                        <h3 class="text-primary">50+</h3>
+                        <p>Mentors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section class="py-5" id="courses">
+    <div class="container">
+        <h2 class="text-center section-title">Popular Courses</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="images\image 1.jpg"
+                         class="card-img-top" alt="Web Development">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">Learn HTML, CSS, Bootstrap and JavaScript basics.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="images\image 2.jpg"
+                         class="card-img-top" alt="Data Science">
+                    <div class="card-body"><br><br><br>
+                        <h5 class="card-title">Data Science</h5>
+                        <p class="card-text">Introduction to data analysis and visualization.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <img src="images\image 3.jpg"
+                         class="card-img-top" alt="UI UX Design">
+                    <div class="card-body"><br><br>
+                        <h5 class="card-title">UI / UX Design</h5>
+                        <p class="card-text">Design modern and user-friendly interfaces for websites.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= INSTRUCTORS ================= -->
+<section class="py-5 bg-light" id="instructors" style="height: 585px;">
+    <div class="container text-center">
+        <h2 class="text-center section-title">Our Instructors</h2>
+
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <img src="images\image 4.jpg"
+                         class="rounded-circle mx-auto instructor-img">
+                    <div class="card-body">
+                        <h5>Rahul Sharma</h5>
+                        <p class="text-muted">Web Developer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <img src="images\image 5.jpg"
+                         class="rounded-circle mx-auto instructor-img">
+                    <div class="card-body">
+                        <h5>Anita Verma</h5>
+                        <p class="text-muted">Data Analyst</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <img src="images\image 6.jpg"
+                         class="rounded-circle mx-auto instructor-img">
+                    <div class="card-body">
+                        <h5>Arjun Mehta</h5>
+                        <p class="text-muted">UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="py-5 bg-primary text-white" id="contact" style="">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <div class="row">
+            <div class="col-md-6">
+                <form>
+                    <input class="form-control mb-3" placeholder="Your Name">
+                    <input class="form-control mb-3" placeholder="Your Email">
+                    <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                    <button class="btn btn-success">Send Message</button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <h5>EduLearn</h5>
+                <p>Ajmer, Rajasthan, India</p>
+                <p>Email: contact@edulearn.com</p>
+                <p>Phone: +91 4859629504</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-4 text-center">
+    <p class="mb-0">© 2025 EduLearn. Created By Sayed Ajmal Rizavi</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
